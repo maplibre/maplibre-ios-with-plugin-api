@@ -18,8 +18,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "MapLibre",
-            url: "https://github.com/maplibre/maplibre-native/releases/download/ios-v2026.11.2-globe/MapLibre.dynamic.plugins.xcframework.zip",
-            checksum: "a9dda2e99626a3a7b10ea5ec8fe5cb066c1aba39875b013f296810f498355c1d"),
+            url: "https://github.com/maplibre/maplibre-native/releases/download/ios-v7.2.0/MapLibre.dynamic.plugins.xcframework.zip",
+            checksum: "dbadf4b3724a73cd64cb29526fdce34a58ab8375003484a7a55a8062fdfac1a0"),
         .target(
             name: "MapLibrePluginApi",
             path: "Sources/MapLibrePluginApi")
